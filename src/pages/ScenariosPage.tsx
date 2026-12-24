@@ -2,8 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Compass, Shield, Crosshair, ArrowRight, Play, CheckCircle, Radio, MapPin, Wind } from 'lucide-react'
 import { useWargameStore, ScenarioPreset } from '../store/wargameStore'
-
-const API_BASE = 'http://localhost:8000'
+import { API_BASE } from '../config/env'
 
 export default function ScenariosPage() {
   const navigate = useNavigate()

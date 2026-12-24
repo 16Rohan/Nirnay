@@ -37,10 +37,7 @@ import { MarkdownRenderer } from '../components/MarkdownRenderer'
 import { TacticalInspector } from '../components/tactical_arena_2d/TacticalInspector'
 import type { ArenaViewMode, TacticalEntity2D, TacticalObjective2D, TacticalEvent2D } from '../types/tactical_arena_2d'
 import '../styles/simulation.css'
-
-// API Base URL
-const API_BASE = 'http://localhost:8000'
-const WS_BASE = 'ws://localhost:8000'
+import { API_BASE, WS_BASE } from '../config/env'
 
 interface ScenarioPreset {
   preset_id: string

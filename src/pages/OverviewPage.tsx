@@ -18,8 +18,7 @@ import {
   ArrowRight,
 } from 'lucide-react'
 import { useWargameStore, ScenarioPreset } from '../store/wargameStore'
-
-const API_BASE = 'http://localhost:8000'
+import { API_BASE } from '../config/env'
 
 export default function OverviewPage() {
   const navigate = useNavigate()
